@@ -1,0 +1,11 @@
+git init: Tạo folder .git trong folder local để tiến hành quản lí code bằng git
+
+git remote and origin <link_địa_chỉ_repo>: Tạo kết nối đến link địa chỉ repo trên clound, nơi sẽ tiếp nhận code sau khi được upload/push
+
+//Push
+git add . : Câu lệnh này sẽ giúp thêm tất cả các file vào trong một cái thùng
+
+git commit -m "Nội dung của cái thùng": Thêm nhãn cho cái thùng
+
+git branch -M main: Tạo ra 1 cái nhánh tên main
+git push ỏigin main: Púh code lên cái nhánh main trên cloud

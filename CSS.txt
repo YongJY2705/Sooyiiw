@@ -1,0 +1,133 @@
+CSS:
+
+
+- Có 3 kiểu để tạo file CSS:
++ Internal
++ External
++ Inline
+- Trong CSS kích thước được tính theo đơn vị px (pixel).
+
+
+1. Cách tạo CSS bằng Internal:
+- Internal là sử dụng một cặp thẻ <style></style> đặt trong file html và viết chương trình CSS ở trong đó.
+- Để bắt đầu tạo một CSS trong Internal thì bắt buộc phải bắt đầu bằng <style></style>
+
+* VD1:
+<!DOCTYPE>
+<html>
+     <head>
+     <title>Hello World</title> 
+     <meta charset="utf-8">
+
+     <style>
+            h1 {
+		color: red;
+		font-size: 20px
+               }
+     </style>
+
+     <head>
+</html>
+
+
+2. Cách tạo CSS bằng External:
+
+- Đây là cách thông dụng trong CSS.
+- File CSS sẽ được tạo riêng biệt bên ngoài file html hoặc ở trên mạng.
+- Và khác với Internal, khi bắt đầu code bằng External thì sẽ ko cần lệnh <style></style> và được phép tạo trực tiếp.
+- Để dùng được file CSS trong file html thì cần phải thực hiện lệnh "GỌI" ĐỊA CHỈ hoặc TÊN của file CSS thông qua câu lệnh    <link rel="stylesheet" href="Tên file"> 
+
+* VD2:
+
+# File html:
+
+<!DOCTYPE>
+<html>
+<head>
+
+     <title>Hello World</title> 
+     <meta charset="utf-8">
+     <link rel="stylesheet" href="main.css"> 
+     
+     <head>
+</html>
+
+
+# File CSS:
+
+h1 {
+   color: red;
+   font-size: 20px 
+    }
+
+3. Cách tạo CSS bằng Inline:
+
+- Đây là cách mà cho tạo trực tiếp vào trong một thẻ mở của html thông qua "astribute style". (style="")
+- Nếu muốn thêm nhiều thuộc tính bê trong thẻ mở của html thì bắt buộc phải ngăn cách nhau bằng dấu ";"
+khi tạo xong một thuộc tính.
+- Cách này tuy ngắn nhưng dễ rối.
+
+* VD3:
+
+# File html:
+
+<body> 
+     <div>
+         <h1 style="color: red; forn-size: 15px">CSS in HTML?</h1>
+     </div>
+</body>
+
+
+
+4. Khái niệm ID và CLASS trong CSS:
+
+- Hai cái ID và CLASS cùng nằm trong cái khái niệm lớn là SELECTORS (là cái cách mình gọi các phần tử trong html)
+- Tại sao phải dùng id ( Trong html có rất nhiều phần tử giống nhau nên muốn phân tách riêng biệt thì phải thêm ID và làm việc một cách dễ dàng hơn )
+
+(1) ID:
+VD: Trong file html có 3 thẻ h1 và khi thực hiện gọi thẻ h1 sang bên file CSS thì sẽ bị thực hiện hết 3 file :
+# File html:
+        <h1>CSS selectors?</h1>
+	<h1>CSS selectors?</h1>
+	<h1>CSS selectors?</h1>
+# File CSS: 
+	h1{
+	   color = red;
+	}
++ Khi này thì cả 3 thẻ h1 trong file html đều sẽ được thực thi và chuyển sang màu đỏ.
+
+- Khi muốn duy nhất một thẻ h1 được thực thi một cách riêng biệt thì phải tiến hành đặt id cho thẻ h1 đó : 
+# File html:
+        <h1 id="first-heading">CSS selectors?</h1>
+	<h1>CSS selectors?</h1>
+	<h1>CSS selectors?</h1>
+# File CSS: 
+	#first-heading{
+	   color = red;
+	}
++ Khi này chỉ duy nhất một thẻ h1 đầu tiên là chuyển sang màu đỏ.
+* WARNING: Không được đặt tên id giống nhau.
+
+(2) CLASS: 
+- Nếu muốn sử dụng một thuộc tính CSS chung cho nhiều đối tượng khác nhau thì sử dụng CLASS.
+- Cái CLASS nó giống như kiểu tạo một cái lớp để lưu trữ các thuộc tính nhằm mục đích sử dụng chung.
+# File html:
+        <h1 id="first-heading">CSS selectors?</h1>
+	<h1 class="second-heading>CSS selectors?</h1>
+	<h1 class="second-heading>CSS selectors?</h1>
+# File CSS: 
+	#first-heading{
+	   color: red;
+	}
+
+	.second-heading{
+	   color: green;
+	   font-size = 20px;
+        }
++ Khi này 2 thẻ h1 còn lại nó sẽ được thực thi cùng nhau.
+
+* Những thuộc tính cơ bản trong CSS:
+
++ Color: Color: color : Là thuộc tính dùng để chỉnh màu sắc.
++ font-size: Là thuộc tính để chỉnh kích thước font chữ.
++ <link rel="stylesheet" href="Tên File CSS"> : Dùng để TRIỆU HỒI file CSS trong External

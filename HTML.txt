@@ -1,0 +1,50 @@
+HTML:
+
+
+- Luôn mở đầu với <!DOCTYPE html> và sau đó là <html>
+
+- Trong html có 2 phần: <head></head> ( Phần sẽ chịu trách nghiệm làm việc trên thanh URL đầu trang )
+                        <body></body> ( Phần sẽ hiển thị trực tiếp các nội dung trong trang )
+
+- <meta charset="UTF-8"> có nghĩa là cho phép tương tác trang bằng tiếng việt.
+
+- Contribute: là một thuộc tính của thẻ.
+
+
+* Một số thẻ thông dụng và cơ bản trong html:
+
++ <!-- Comments --> : Nếu muốn thêm chú thích cho code.
+
++ <title></title>: Có thể tạm hiểu là đặt tên cho URL (nó sẽ hiển thị trên thanh trang thẻ).
+
++ h1 - h6: <h1> mean heading (có nghĩa là tiêu đề trong một trang web [ giảm dần về kích cỡ ]) </h1>.
+
++ p : <p> means paraphase (có nghĩa nội dung chính của trang) </p>.
+
++ img: means image (có nghĩa là thêm ảnh vào trang). <img src="URL của ảnh" alt="Tiêu đề sẽ được hiển thị khi ảnh bị lỗi hay chưa load kịp">.
+
++ a: means anchor (tạm dịch là mỏ neo, có chức năng add link vào trực tiếp trang web). <a href="URL của trang cần gắn">Ghi tiêu đề trên link(nếu cần)</a>.
+
++ ul, li: means unordered list và list item "một ul có có thể có nhiều li(nếu muốn nhân bản li nhanh thì nhấn [li*n])". <ul>
+		   <li> Điền tiêu đè tại đây</li>
+	           </ul>
+
++ Có thể thay ul, li bằng ol, li: Tác dụng không khác gì cái ul, li nhưng thay vì ul hiển thị dấu chấm trước line thì ol sẽ hiển thị số thứ tự. 
+
++ table: trong table có hai dạng: <thead></thead> và <tbody></tbody>:
+				;  <thead>
+                                     	<th></th> (table heading)
+                                   </thead>
+
+                                ;  <tbody>
+                                    	<tr></tr> (table row)
+                                   </tbody>
+
++ input: tạm thời có ba loại(text, checkbox và radio):
+				; checktest : <input type="checktext"> (tạo ra một ô để nhâp thông tin).
+				; checkbox : <input type="checkbox"> (tạo ra ô vuông để tích nhiều ô).
+				; radio : <input name="gender type="radio"> (để dùng cái này phải tạo ra một cái name và nó sẽ hoạt động theo kiểu chỉ chọn được một cái).
+
++ button : tạo ra một cái nút. <button>Đăng ký</button>
+
++ div : tạo ra một cái khung để chứa tất cả đối tượng.
